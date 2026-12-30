@@ -1,0 +1,48 @@
+{
+ "repo": "33000-population-apis-for-agents-by-agentpopulation",
+ "title": "Population API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 33243,
+ "unique_urls": 33243,
+ "services": 2714,
+ "formats": {
+  "json": 32032,
+  "xml": 519,
+  "csv": 498,
+  "geojson": 194
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 16940,
+  "Government & Open Data": 8712,
+  "Statistics & Economy": 3896,
+  "Transport & Mobility": 1412,
+  "Health": 620,
+  "Environment": 597,
+  "Hydrology & Oceans": 353,
+  "Science": 275,
+  "Hazards": 153,
+  "Energy": 87,
+  "Finance": 75,
+  "Weather & Climate": 55,
+  "Aviation": 48,
+  "Maritime": 20
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `population, poblacion, bevolking, demographic, demographics`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Population_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 33243
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
